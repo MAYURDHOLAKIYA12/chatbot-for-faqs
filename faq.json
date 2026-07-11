@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "question": "How can I apply for undergraduate admission at the college?",
+    "answer": "To apply for undergraduate admission, you must complete the online application form available on our admissions portal. You will need to submit your high school transcripts, standardized test scores (optional for some courses), letters of recommendation, and a personal statement. A non-refundable application fee of $50 is required, which can be paid online via credit card or electronic check. Once submitted, you can track the status of your application through the applicant dashboard."
+  },
+  {
+    "id": 2,
+    "category": "Admissions",
+    "question": "What are the eligibility criteria for the Bachelor of Science in Computer Science program?",
+    "answer": "Applicants for the BS in Computer Science must have completed high school with a minimum cumulative GPA of 3.0 on a 4.0 scale. Pre-requisite coursework includes at least four years of English, three years of mathematics (including pre-calculus or calculus), and three years of science (including physics or chemistry). Standardized test scores (SAT/ACT) are optional but recommended. Transfer students must have completed at least 24 transferable credits with a minimum GPA of 2.75."
+  },
+  {
+    "id": 3,
+    "category": "Admissions",
+    "question": "What is the deadline for submitting admission applications for the upcoming academic year?",
+    "answer": "For the Fall semester, the Early Decision deadline is November 1st, and the Regular Decision deadline is January 15th. For the Spring semester, the application deadline is October 1st. All supporting documents, including transcripts and recommendation letters, must be received within two weeks of the application deadline to ensure full consideration."
+  },
+  {
+    "id": 4,
+    "category": "Admissions",
+    "question": "Are there any scholarship opportunities available for incoming freshmen, and how do I apply?",
+    "answer": "Yes, we offer both merit-based and need-based scholarships. Merit scholarships are automatically evaluated based on your high school GPA and test scores submitted during the admissions process; no separate application is required. For need-based scholarships and federal aid, you must complete the Free Application for Federal Student Aid (FAFSA) by March 1st. Additional departmental scholarships may require a separate application, available on our website's financial aid section."
+  },
+  {
+    "id": 5,
+    "category": "Admissions",
+    "question": "What documents are required to be uploaded during the online application process?",
+    "answer": "You must upload official or unofficial high school transcripts, a copy of your government-issued identification (such as a passport or driver's license), a personal essay of 500-650 words, and contact details for two recommenders. International students must also upload proof of English proficiency (TOEFL or IELTS) and a declaration of finances."
+  },
+  {
+    "id": 6,
+    "category": "Admissions",
+    "question": "How do I transfer from another university to this college, and will my credits transfer?",
+    "answer": "Transfer students must apply using the Transfer Student Application on our portal. You must submit official transcripts from all colleges previously attended. Generally, credits are transferable if they were completed at an accredited institution with a grade of 'C' or higher and match our curriculum. An official credit evaluation report will be sent to you within 3 weeks of your admission acceptance."
+  },
+  {
+    "id": 7,
+    "category": "Admissions",
+    "question": "Is there an application fee, and how can it be paid? Can I request a waiver?",
+    "answer": "The application fee is $50 and must be paid online via the portal using a credit/debit card or net banking. Fee waivers are available for students who demonstrate financial need. To request a waiver, you must submit a Fee Waiver Request Form along with supporting documents, such as a waiver recommendation from your high school guidance counselor, before submitting your application."
+  },
+  {
+    "id": 8,
+    "category": "Admissions",
+    "question": "What is the difference between early decision and regular decision admission phases?",
+    "answer": "Early Decision (ED) is a binding agreement. If accepted, you commit to enroll at our college and withdraw applications to all other schools. ED applicants must apply by November 1st and receive decisions in mid-December. Regular Decision (RD) is non-binding, with an application deadline of January 15th, and decisions are announced by April 1st. Students accepted under RD have until May 1st to commit."
+  },
+  {
+    "id": 9,
+    "category": "Admissions",
+    "question": "How long does the admission review process take, and how will I be notified of my status?",
+    "answer": "The evaluation process typically takes 6 to 8 weeks after all required materials are received. You will receive an email notification when a decision has been made. The official acceptance letter and details regarding enrollment steps will be posted directly to your applicant portal under the 'Decision Letters' tab."
+  },
+  {
+    "id": 10,
+    "category": "Admissions",
+    "question": "Can international students apply, and what additional language proficiency certificates are required?",
+    "answer": "Yes, we welcome applications from international students. If English is not your native language, you must submit proof of English language proficiency. We accept TOEFL (minimum score of 80 iBT), IELTS (minimum band score of 6.5), or Duolingo English Test (minimum score of 110). These scores must be sent directly to our institution code from the testing agency."
+  },
+  {
+    "id": 11,
+    "category": "Academics",
+    "question": "What is the minimum GPA required to remain in good academic standing?",
+    "answer": "Undergraduate students must maintain a minimum cumulative GPA of 2.0 on a 4.0 scale to remain in good academic standing. If a student's GPA falls below 2.0, they will be placed on academic probation for the subsequent semester. Failure to raise the GPA to 2.0 or higher during the probation period may lead to academic suspension."
+  },
+  {
+    "id": 12,
+    "category": "Academics",
+    "question": "How do I declare or change my major/specialization?",
+    "answer": "To declare or change your major, you must fill out the Change of Major Form available on the registrar's portal. It is highly recommended to consult with your current academic advisor and the department chairperson of the new major before submitting the form. Some majors have specific course prerequisites and minimum GPA thresholds that must be met before approval."
+  },
+  {
+    "id": 13,
+    "category": "Academics",
+    "question": "What is the process for registering for courses for the next semester?",
+    "answer": "Course registration occurs online through the student portal during designated registration windows, which are assigned based on your class standing (seniors first, followed by juniors, sophomores, and freshmen). Before registering, you must meet with your academic advisor to review your plan of study and clear the registration hold. You then add courses to your cart and submit them to finalize registration."
+  },
+  {
+    "id": 14,
+    "category": "Academics",
+    "question": "Can I take a leave of absence, and what are the academic implications?",
+    "answer": "Yes, students in good standing can apply for a Leave of Absence (LOA) for personal, medical, or professional reasons for up to two consecutive semesters. An LOA request must be submitted via the student portal and approved by the Dean of Students and the Registrar before the semester begins. During an LOA, your student status is inactive, meaning you cannot attend classes, reside in dorms, or use campus facilities."
+  },
+  {
+    "id": 15,
+    "category": "Academics",
+    "question": "How can I contact my academic advisor, and how often should I meet with them?",
+    "answer": "Your academic advisor is listed under the 'Academic Profile' section of your student portal. You can email them directly to schedule an appointment, or use the online booking tool available on the portal. You are required to meet with your advisor at least once per semester to discuss course selection and graduation progression, though meeting more frequently is encouraged."
+  },
+  {
+    "id": 16,
+    "category": "Academics",
+    "question": "What are the requirements to graduate with honors?",
+    "answer": "Graduation honors are awarded based on cumulative GPA upon graduation. 'Cum Laude' is awarded to students with a GPA of 3.5 to 3.69, 'Magna Cum Laude' for 3.7 to 3.89, and 'Summa Cum Laude' for 3.9 to 4.0. Additionally, students must complete at least 60 credits of coursework graded on the traditional letter system at this college to qualify."
+  },
+  {
+    "id": 17,
+    "category": "Academics",
+    "question": "How does the course add/drop period work, and what is the last day to withdraw from a class?",
+    "answer": "The add/drop period runs during the first week of each semester. During this time, courses can be added or dropped from your schedule without academic or financial penalty. After the first week, you can withdraw from a course up until the end of the tenth week of the semester. A grade of 'W' will be recorded on your transcript, which does not affect your GPA but might impact financial aid eligibility."
+  },
+  {
+    "id": 18,
+    "category": "Academics",
+    "question": "Are double majors permitted, and how does that affect the overall course load?",
+    "answer": "Double majors are permitted, provided you can fulfill the core and departmental requirements for both disciplines. Pursuing a double major requires completing at least 120-140 total credits, which may extend your time to graduation. You must obtain approvals from the chairpersons of both departments and submit a Double Major Declaration Form to the Registrar."
+  },
+  {
+    "id": 19,
+    "category": "Academics",
+    "question": "Where can I find the official academic calendar for the current school year?",
+    "answer": "The official academic calendar is published on the college homepage under the 'Academics' menu. It contains important dates, including the start and end dates of terms, academic holidays, class registration windows, exam periods, and registration deadlines. It is updated annually in spring for the upcoming academic year."
+  },
+  {
+    "id": 20,
+    "category": "Academics",
+    "question": "What support services are available for students struggling in their courses?",
+    "answer": "We offer extensive support services, including free tutoring at the Academic Success Center, writing workshops at the Writing Lab, and group study sessions. Students can also visit their instructors during scheduled office hours, which are listed in the course syllabus. Peer mentoring and academic success workshops are also scheduled throughout the semester."
+  },
+  {
+    "id": 21,
+    "category": "Exams",
+    "question": "When and where are the final examinations schedules published?",
+    "answer": "Final exam schedules are published by the Registrar's Office roughly midway through the semester. You can find the schedule on the college website under the 'Exams' page and as a personalized schedule in your student portal. Make sure to double-check course sections to avoid scheduling conflicts."
+  },
+  {
+    "id": 22,
+    "category": "Exams",
+    "question": "What is the policy if I miss an exam due to a medical emergency?",
+    "answer": "If you miss a final exam due to a documented medical emergency, you must notify your instructor and submit a Medical Makeup Request form to the department chair within 48 hours of the scheduled exam. You must supply a valid medical certificate from a certified practitioner. If approved, you will be assigned an incomplete grade 'I' and a makeup exam will be scheduled."
+  },
+  {
+    "id": 23,
+    "category": "Exams",
+    "question": "How can I apply for exam accommodations for special needs or disabilities?",
+    "answer": "Students requiring exam accommodations must register with the Office of Disability Services. You need to submit current documentation of your disability from a certified medical specialist. Once approved, the office will issue an Accommodation Letter, which you must share with your professors to arrange quiet rooms, extra time, or assistive technology."
+  },
+  {
+    "id": 24,
+    "category": "Exams",
+    "question": "What are the regulations regarding academic integrity and cheating during examinations?",
+    "answer": "The college enforces a strict Honor Code. Cheating, plagiarism, unauthorized notes, electronic devices (unless permitted), and looking at another student's work are serious violations. Penalties range from a failing grade ('F') on the exam or course to suspension or expulsion, depending on the severity and decision of the Academic Integrity Board."
+  },
+  {
+    "id": 25,
+    "category": "Exams",
+    "question": "How long does it take for exam grades to be published, and where can I view them?",
+    "answer": "Instructors are required to submit final grades within 72 hours of the final exam. Once processed by the Registrar, grades are released in batches and can be viewed under the 'Grades' tab of your student portal. Official transcript grades are typically updated within two weeks after the exam week ends."
+  },
+  {
+    "id": 26,
+    "category": "Exams",
+    "question": "What is the process for requesting a revaluation or grade review of a final exam?",
+    "answer": "If you believe there was a calculation or grading error, you must first contact your instructor to request an informal review. If this does not resolve the issue, you can submit a Formal Grade Appeal to the department chair within 15 days of the grade publication. The appeal must contain copy of the syllabus, the graded work, and a written justification."
+  },
+  {
+    "id": 27,
+    "category": "Exams",
+    "question": "Can I retake a course if I failed the final exam, and how does it affect my GPA?",
+    "answer": "Yes, you can retake a course to improve your grade. When you repeat a course, the new grade replaces the original grade in the calculation of your cumulative GPA, though the original grade remains visible on your academic transcript. You can repeat a course up to a maximum of two times without special permission."
+  },
+  {
+    "id": 28,
+    "category": "Exams",
+    "question": "What items are allowed inside the examination hall, and what is strictly prohibited?",
+    "answer": "You must bring your physical Student ID card, writing instruments, and standard materials specified by the instructor. Prohibited items include smartphones, smartwatches, programmable calculators (unless explicitly approved), notes, textbooks, and bags. All unauthorized electronic items must be turned off and placed in designated storage zones."
+  },
+  {
+    "id": 29,
+    "category": "Exams",
+    "question": "What is the procedure for clearing backlogs or supplementary exams?",
+    "answer": "Supplementary exams are held prior to the start of the next semester for students who failed or missed regular exams due to approved reasons. You must register for supplementary exams through the exam portal and pay a processing fee of $20 per course. Registration opens two weeks after the release of main semester results."
+  },
+  {
+    "id": 30,
+    "category": "Exams",
+    "question": "How is the Cumulative Grade Point Average (CGPA) calculated from exam grades?",
+    "answer": "CGPA is calculated by dividing the total quality points earned by the total credit hours attempted. Quality points are determined by multiplying the course credits by the grade point equivalent of the grade earned (e.g., A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0). Pass/Fail and Withdrawn ('W') courses are excluded from this calculation."
+  },
+  {
+    "id": 31,
+    "category": "Services",
+    "question": "How do I apply for on-campus housing or hostel accommodation?",
+    "answer": "Housing applications are managed through the Student Housing Portal. Incoming freshmen must submit their housing preference form and pay a $200 security deposit by June 1st. Returning students participate in a room selection lottery in March. Confirmation of room assignments and roommate details are released in mid-July."
+  },
+  {
+    "id": 32,
+    "category": "Services",
+    "question": "What counseling and mental health services are available for students?",
+    "answer": "The Student Counseling Center offers free, confidential mental health services to all enrolled students. Services include individual counseling, group therapy, crisis intervention, workshops, and psychiatric referrals. You can book an appointment in person, over the phone, or via the secure healthcare tab in the student portal."
+  },
+  {
+    "id": 33,
+    "category": "Services",
+    "question": "How does the campus health clinic operate, and what services do they provide?",
+    "answer": "The campus health clinic is staffed by registered nurses and a physician. It offers basic primary care, treatment of minor illnesses and injuries, immunizations, and wellness consultations. The clinic is open Monday through Friday, 8:00 AM to 5:00 PM. Walk-ins are welcome, but scheduling online in advance is highly recommended."
+  },
+  {
+    "id": 34,
+    "category": "Services",
+    "question": "What dining options and meal plans are available on campus?",
+    "answer": "The campus features a central dining commons, food courts, and several coffee shops. We offer three primary meal plans: Unlimited, 14-meals-per-week, and Block 90. All meal plans come with 'Dining Dollars' that can be spent at retail food locations. You can change your meal plan during the first two weeks of the semester via the housing portal."
+  },
+  {
+    "id": 35,
+    "category": "Services",
+    "question": "How can I join student clubs, organizations, or the student government?",
+    "answer": "We have over 100 student organizations representing academic, cultural, athletic, and special interest groups. You can explore all active organizations and join them through the 'Campus Life' portal. A Student Activities Fair is also organized at the beginning of each semester on the main quad, where you can meet club officers."
+  },
+  {
+    "id": 36,
+    "category": "Services",
+    "question": "What career services and job placement assistance does the college offer?",
+    "answer": "The Career Services Center offers resume building sessions, interview preparation, mock interviews, and career counseling. They host annual career fairs and maintain our online job board, Handshake, where students can apply for internships, co-ops, and full-time jobs. You can visit the center during walk-in hours or schedule an appointment online."
+  },
+  {
+    "id": 37,
+    "category": "Services",
+    "question": "Is there a gym or recreation center available for students, and what are the hours?",
+    "answer": "Yes, the Student Recreation Center features a fully-equipped gym, an indoor running track, basketball courts, and a swimming pool. Access is free for all current students with a valid Student ID card. Regular hours are Monday to Thursday 6:00 AM to 11:00 PM, Friday 6:00 AM to 9:00 PM, and weekends 9:00 AM to 8:00 PM."
+  },
+  {
+    "id": 38,
+    "category": "Services",
+    "question": "How do I get a replacement student ID card if mine is lost or damaged?",
+    "answer": "To get a replacement ID, you must visit the Student Card Services Office in the administration building. You will need to show a government-issued photo ID. A replacement fee of $25 is charged, which can be paid via credit card or charged to your student account. The old card is immediately deactivated for security reasons."
+  },
+  {
+    "id": 39,
+    "category": "Services",
+    "question": "What campus safety measures and emergency services are active at night?",
+    "answer": "The Campus Security Force patrols 24/7. Emergency blue-light phones are located throughout campus and connect directly to dispatchers. We also offer a SafeWalk escort service from dusk until 2:00 AM to walk students safely to their dorms or vehicles; you can request a walk via the Campus Safety app or by dialing extension 5555."
+  },
+  {
+    "id": 40,
+    "category": "Services",
+    "question": "Where can I find information about campus parking permits and transit services?",
+    "answer": "All student vehicles parked on campus must display a valid parking permit. You can purchase a semester or annual permit online via the Parking Portal. A free shuttle service operates on a continuous loop around campus and local transit routes from 7:00 AM to 10:00 PM. Routes and live schedules are available on the campus mobile app."
+  },
+  {
+    "id": 41,
+    "category": "Admin",
+    "question": "How and when do I pay my tuition fees, and what payment methods are accepted?",
+    "answer": "Tuition bills are posted to your online student account approximately one month before the semester starts. Payments must be settled by the first day of classes. We accept online payments via credit card, electronic funds transfer (EFT), or bank wire transfers. Check payments can also be mailed or hand-delivered to the Bursar's Office."
+  },
+  {
+    "id": 42,
+    "category": "Admin",
+    "question": "What is the college's tuition refund policy if I withdraw from classes early in the term?",
+    "answer": "Tuition refunds are calculated on a sliding scale based on when you officially drop or withdraw from courses. 100% refund is given during the first week of classes (add/drop period), 75% in the second week, 50% in the third week, and 25% in the fourth week. No refunds are issued after the fourth week of classes. Fees are non-refundable."
+  },
+  {
+    "id": 43,
+    "category": "Admin",
+    "question": "How do I obtain an official academic transcript or enrollment verification letter?",
+    "answer": "You can request official transcripts and enrollment verifications online via the National Student Clearinghouse or through the 'Registrar Requests' section of your student portal. Official electronic transcripts cost $10 per copy and are processed in 24 hours. Verification letters are free and can be downloaded instantly from the portal."
+  },
+  {
+    "id": 44,
+    "category": "Admin",
+    "question": "What is the process for setting up a monthly tuition payment plan?",
+    "answer": "The college offers a interest-free Tuition Payment Plan (TPP) that divides your semester bill into 4 or 5 monthly installments. There is a non-refundable enrollment fee of $35 per semester. You can enroll in the payment plan online via the billing portal before the tuition deadline. Installments are auto-debited on the 1st of each month."
+  },
+  {
+    "id": 45,
+    "category": "Admin",
+    "question": "How can I update my personal contact information, such as address or phone number, in official records?",
+    "answer": "You can update your mailing address, personal email, and phone number directly under the 'Personal Profile' tab of the student portal. If you need to make a legal name change or update your Social Security Number, you must submit a Name/SSN Change Form in person to the Registrar's Office with original legal documentation."
+  },
+  {
+    "id": 46,
+    "category": "Admin",
+    "question": "What is the policy regarding locker rentals on campus?",
+    "answer": "Lockers are available for rent in academic buildings and athletic centers. You can request a locker permit from the Student Union Administration Office. The rental fee is $15 per semester, and you must provide your own lock. All lockers must be cleared and locks removed by the last day of final examinations each semester."
+  },
+  {
+    "id": 47,
+    "category": "Admin",
+    "question": "Who should I contact for student loan verification and external scholarship billing?",
+    "answer": "For student loan certifications, deferments, and external scholarship billing, you should contact the Financial Aid Office. If your scholarship sponsor requires a formal invoice, you can submit the billing authorization documents to the Bursar's Office at bursar-billing@college.edu at least 2 weeks before the payment deadline."
+  },
+  {
+    "id": 48,
+    "category": "Admin",
+    "question": "How do I request a formal grade appeal if I suspect administrative errors?",
+    "answer": "If you suspect an administrative grading error (e.g., incorrect entry of grades on portal), you should submit a Grade Correction Request directly to the Registrar within 30 days of the end of the term. The registrar will coordinate with the course instructor and department head to review the grading sheet and authorize changes."
+  },
+  {
+    "id": 49,
+    "category": "Portal",
+    "question": "How do I reset my student portal login password if I am locked out?",
+    "answer": "To reset your password, click the 'Forgot Password?' link on the portal login page. Enter your student email address and follow instructions to answer your security questions or request a verification link. Alternatively, contact the IT Help Desk at 555-0199 or visit them in the library basement with a valid photo ID."
+  },
+  {
+    "id": 50,
+    "category": "Portal",
+    "question": "How do I connect to the high-speed campus Wi-Fi network on my laptop or mobile phone?",
+    "answer": "To connect to the Wi-Fi, select the 'Campus-Secure' network on your device. When prompted, enter your student portal username and password. You may be asked to accept a security certificate upon connection. For gaming consoles and smart TVs, you must register the device's MAC address on the IT portal first."
+  },
+  {
+    "id": 51,
+    "category": "Portal",
+    "question": "Why is my student portal showing a 'financial hold', and how do I clear it?",
+    "answer": "A financial hold is placed on your account if there is an outstanding balance for tuition, library fines, parking tickets, or health center fees. You can view the details under the 'Account Holds' section of the portal. The hold will be automatically cleared within 1 hour once the balance is paid in full online through the portal."
+  },
+  {
+    "id": 52,
+    "category": "Portal",
+    "question": "Where can I access my student email account, and how do I configure it on my phone?",
+    "answer": "Your student email account is hosted by Google Workspace. You can access it by going to mail.google.com and logging in using your full student email address (username@student.college.edu) and portal password. To configure it on your phone, add a new 'Google' account under settings and sign in with your student credentials."
+  },
+  {
+    "id": 53,
+    "category": "Portal",
+    "question": "How do I submit assignments online through the Learning Management System (LMS)?",
+    "answer": "To submit an assignment, log in to the LMS portal (Canvas/Moodle), select your course, and navigate to the 'Assignments' or 'Modules' page. Click on the assignment name, then click the 'Submit Assignment' button. Upload your file in the approved format (e.g., PDF, DOCX), verify the submission preview, and click submit."
+  },
+  {
+    "id": 54,
+    "category": "Portal",
+    "question": "What system requirements are recommended for running the college online portal software?",
+    "answer": "Our online portal runs best on the latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, or Apple Safari. We recommend a computer with at least 8GB of RAM, a dual-core processor, and a stable broadband internet connection. Cookies and JavaScript must be enabled in your browser settings for the portal to work."
+  },
+  {
+    "id": 55,
+    "category": "Portal",
+    "question": "Who should I contact if the student portal is offline or crashes during course registration?",
+    "answer": "If the student portal crashes or is unresponsive during course registration, please contact the IT Help Desk immediately via email at helpdesk@college.edu or call the hotline at 555-0199. IT staff monitor portal load during registration peaks and post real-time status updates and backup registration forms on the college social media pages."
+  }
+]
